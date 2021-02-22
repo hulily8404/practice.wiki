@@ -37,3 +37,6 @@ SELECT SUM(O.OrderTotal) OVER (
 	ORDER BY O.OrderNumber, O.CustomerID
 	)AS TotalByCustomer
 FROM @TEMP AS O
+
+Effective SQL中文版 | 寫出良好SQL的61個具體做法 筆記
+出自149頁
