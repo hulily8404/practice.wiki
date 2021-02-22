@@ -1,4 +1,4 @@
-`--認識如何使用窗口函式
+--認識如何使用窗口函式
 
 DECLARE @TEMP TABLE(
 OrderNumber INT IDENTITY PRIMARY KEY NOT NULL,
@@ -36,4 +36,4 @@ SELECT SUM(O.OrderTotal) OVER (
 	PARTITION BY O.CustomerID
 	ORDER BY O.OrderNumber, O.CustomerID
 	)AS TotalByCustomer
-FROM @TEMP AS O`
+FROM @TEMP AS O
