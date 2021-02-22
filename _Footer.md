@@ -1,1 +1,0 @@
-# Effective SQL中文版 | 寫出良好SQL的61個具體做法 筆記
