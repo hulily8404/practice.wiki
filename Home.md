@@ -1,1 +1,2 @@
-Welcome to the practice wiki!
+# SQL
+認識如何使用窗口函式
